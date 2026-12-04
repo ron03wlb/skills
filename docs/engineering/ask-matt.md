@@ -91,7 +91,7 @@ For a new software project without a governing Spec, the personal `/start-projec
 
 `start-project` remains a personal skill, outside the promoted plugin.
 
-For a personal daily reflection, use `/daily-journal`; it keeps reflection voice-first and adds compact English practice after completion.
+For a personal daily reflection, use `/daily-journal`; it keeps reflection voice-first, scores the day out of 100, saves to Heptabase only after the user confirms the preview, and adds compact English practice after completion.
 
 Use [to-questionnaire](https://aihero.dev/skills-to-questionnaire) when another person holds the missing decision, [wizard](https://aihero.dev/skills-wizard) for human-only dashboard or credential steps, and [wait-what](https://aihero.dev/skills-wait-what) when the last explanation needs a clearer second pass. [skill-gardener](https://aihero.dev/skills-skill-gardener) audits the skill catalog; [writing-for-agents](https://aihero.dev/skills-writing-for-agents) governs the approved instruction, structure, and routing changes that follow.
 
